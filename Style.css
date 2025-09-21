@@ -1,0 +1,73 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+    background-color: hsl(47, 88%, 63%);
+    font-family: "Figtree", sans-serif;
+    }
+
+.contenedor {
+width: 400px;
+background-color: hsl(0, 0%, 100%);
+/* margin-left: auto;
+margin-right: auto;
+margin-top: 100px; */
+margin: 180px auto;
+padding: 20px;
+border: 2px solid black;
+border-radius: 15px;
+box-shadow: 8px 8px 0 0 rgb(0, 0, 0);
+}
+
+.Banner {
+    width: 100%;
+    border-radius: 10px;
+    }
+.Bottom {
+    text-align: center;
+    font-weight: 600;
+    width: 84px;
+    font-size: 14px;
+    padding: 5px 0;
+    margin: 10px 0 5px;
+    background-color: hsl(47, 88%, 63%);
+    border-radius: 5px;
+}
+.Published {
+    font-size: 12px;
+    font-weight: 450;
+}
+h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 20px 0;
+}
+.Párrafo{
+    color: hsl(0, 0%, 42%);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 23px;
+}
+.Autor{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 0.5px solid #007bff;
+}
+.Avatar {
+    margin-top: 15px;
+    position: relative;
+}
+.Avatar img {
+    width: 35px;
+    margin-right: 10px;
+}
+.Avatar span {
+    font-size: 14px;
+    font-weight: 900;
+    position: absolute;
+    top: 10px;
+}
